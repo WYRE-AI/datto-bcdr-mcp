@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Docker image now runs on Node.js 26 (`node:26-alpine`); Node.js 22 is the minimum.** Node.js 20 reached end of life on 2026-04-30. This releases the Node 26 base image bump merged in #98.
+
 - The MCP server factory (`createMcpServer`) moved from `src/index.ts` into a new `src/mcp-server.ts` module so tests (and future transports) can drive the real server; `src/index.ts` keeps the stdio/HTTP transport wiring. No behavior change.
 
 ### Fixed
